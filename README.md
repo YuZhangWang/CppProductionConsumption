@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/70ProductionConsumption` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppProductionConsumption`](https://github.com/YuZhangWang/CppProductionConsumption) |
-| 配套博客 | [生产者消费者问题](https://yuzhang.wang/project-cpp-production-consumption/) |
+| 配套博客 | [生产者消费者问题](https://yuzhang.wang/227-cpp-production-consumption/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[生产者消费者问题](https://yuzhang.wang/project-cpp-production-consumption/)
+- 博客文章：[生产者消费者问题](https://yuzhang.wang/227-cpp-production-consumption/)
 - GitHub 仓库：[CppProductionConsumption](https://github.com/YuZhangWang/CppProductionConsumption)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
